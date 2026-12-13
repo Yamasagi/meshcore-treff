@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DARC L20//MeshCore-Treff//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:meshcore-20270109@dl0rn.de
+DTSTAMP:20261213T085600Z
+DTSTART:20270109T140000Z
+DTEND:20270109T160000Z
+SUMMARY:MeshCore-Treff – DARC L20
+LOCATION:Kultur- und Freizeitzentrum Rheinhausen\,
+ Schwarzenberger Straße 147\, 47226 Duisburg
+DESCRIPTION:Ohne Internet. Ohne Mobilfunk. Das Funknetz zum Mitmachen.\n
+ Anmeldung: dm1cha@darc.de\nWhatsApp: 02065-9017484
+URL:https://yamasagi.github.io/meshcore-treff/
+END:VEVENT
+END:VCALENDAR
